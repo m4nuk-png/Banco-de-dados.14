@@ -1,0 +1,17 @@
+# Sistema Operacional
+.DS_Store
+Thumbs.db
+
+# Editores / IDEs
+.vscode/
+.idea/
+*.swp
+
+# Ambiente / credenciais
+.env
+*.log
+
+# Dependencias (caso o /src use Node, Python, etc.)
+node_modules/
+__pycache__/
+venv/
