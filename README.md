@@ -6,13 +6,6 @@ Projeto acadêmico de um **Sistema de Gestão Escolar**: cadastro de alunos, pro
 
 ---
 
-## 👥 Integrantes do Grupo
-
-| Nome | Matrícula |
-|------|-----------|
-| _(preencher)_ | _(preencher)_ |
-| _(preencher)_ | _(preencher)_ |
-| _(preencher)_ | _(preencher)_ |
 
 ---
 
@@ -145,17 +138,4 @@ A escolha do SGBD deve partir dos **requisitos de acesso aos dados** porque cada
 
 Uma escolha errada no início gera um impacto caro e difícil de reverter: **gargalos de performance** (consultas com muitos `JOIN` forçados sobre um banco que não foi feito para isso, ou o oposto, integridade controlada manualmente na aplicação), **dificuldade de modelagem** (forçar dados relacionais em documentos, ou duplicar e dessincronizar informação), e **custos desnecessários de infraestrutura e retrabalho**, já que migrar de SGBD com o projeto avançado costuma significar reescrever grande parte da camada de dados. Por isso o levantamento de requisitos e a análise das entidades vêm **antes** do código: é nessa fase que a arquitetura é decidida.
 
----
 
-## 📁 Estrutura do Repositório
-
-```
-sistema-escolar/
-├── README.md            # Escopo documentado (este arquivo)
-├── docs/
-│   └── DER.md           # Diagrama Entidade-Relacionamento e descrição
-├── database/
-│   └── init.sql         # Script de criação do banco + regras de negócio
-└── src/
-    └── .gitkeep         # Reservado para o código-fonte da aplicação
-```
